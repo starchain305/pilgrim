@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -48,7 +49,7 @@ main,header,footer{position:relative;z-index:1}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:36px 0 72px}
 .hero h1{font-size:clamp(64px,13vw,128px);line-height:1;letter-spacing:.12em;color:var(--parchment);text-shadow:0 0 36px rgba(240,207,122,.28)}
 .hero .tag{display:inline-block;margin-top:14px;font-size:13px;color:var(--mist);border:1px dashed var(--line);padding:2px 12px;border-radius:99px}
-.hero .lead{margin-top:28px;max-width:30em;font-size:19px}
+.hero .lead{margin-top:28px;font-size:19px}
 .hero .lead em{font-style:normal;color:var(--star)}
 .map{width:100%;max-width:400px;justify-self:center;height:auto}
 @media (max-width:760px){.hero{grid-template-columns:1fr;padding-bottom:48px}.map{max-width:320px}}
@@ -94,7 +95,7 @@ main,header,footer{position:relative;z-index:1}
 .sec{padding:64px 0;border-top:1px solid var(--line)}
 .sec h2{font-size:clamp(28px,5vw,40px);letter-spacing:.06em}
 .sec .sub{margin-top:8px;color:var(--mist);font-size:15px}
-.sec .body{margin-top:28px;max-width:34em}
+.sec .body{margin-top:28px}
 .sec .body p+p{margin-top:1em}
 .key{color:var(--star)}
 </style>
@@ -138,7 +139,7 @@ main,header,footer{position:relative;z-index:1}
 <style>
 .seal-row{margin-top:28px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 .seal-row svg{flex:0 0 auto}
-.seal-row p{flex:1 1 280px;max-width:30em}
+.seal-row p{flex:1 1 280px}
 </style>
 <div class="wrap sec">
   <h2>봉인된 신들</h2>
@@ -156,6 +157,7 @@ main,header,footer{position:relative;z-index:1}
 
 <section id="travelers">
 <style>
+.sec .body.wide{max-width:none}
 .trav{margin-top:32px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .pc{border:1px dashed var(--line);border-radius:6px;padding:22px 20px;display:flex;gap:16px;align-items:center}
 .pc i{flex:0 0 46px;height:46px;border-radius:50%;border:1px solid var(--star);display:grid;place-items:center;color:var(--star);font-style:normal;font-family:var(--font-display);font-size:20px}
@@ -166,7 +168,7 @@ main,header,footer{position:relative;z-index:1}
 <div class="wrap sec">
   <h2>여행자들</h2>
   <p class="sub">신에게 선택받은 이들</p>
-  <div class="body">
+  <div class="body wide">
     <p>여행자들은 신에게 선택받았고, 봉인을 풀기 위해 대륙을 옮겨 다닌다. 이 이야기의 주인공이다.</p>
   </div>
   <div class="trav">
