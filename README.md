@@ -1,5 +1,3 @@
-[index.html](https://github.com/user-attachments/files/36264582/index.html)
-<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
